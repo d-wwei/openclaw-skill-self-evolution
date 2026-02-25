@@ -16,19 +16,19 @@ Requires `git` on PATH. See [SKILL.md](SKILL.md) for full instructions.
 
 ```bash
 cd /path/to/your-openclaw-workspace
-git clone https://github.com/<YOUR_USERNAME>/openclaw-skill-self-evolution.git skills/self-evolution
+git clone https://github.com/d-wwei/openclaw-skill-self-evolution.git skills/self-evolution
 ```
 
 Or add as a submodule:
 
 ```bash
-git submodule add https://github.com/<YOUR_USERNAME>/openclaw-skill-self-evolution.git skills/self-evolution
+git submodule add https://github.com/d-wwei/openclaw-skill-self-evolution.git skills/self-evolution
 ```
 
 ### Option 2: Copy into OpenClaw skills
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/openclaw-skill-self-evolution.git /tmp/self-evolution-skill
+git clone https://github.com/d-wwei/openclaw-skill-self-evolution.git /tmp/self-evolution-skill
 mkdir -p ~/.openclaw/skills
 cp -r /tmp/self-evolution-skill ~/.openclaw/skills/self-evolution
 ```

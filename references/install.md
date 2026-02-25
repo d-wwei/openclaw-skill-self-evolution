@@ -4,10 +4,10 @@
 
 ```bash
 # 克隆到 OpenClaw 工作区
-git clone https://github.com/YOUR_USERNAME/openclaw-skill-self-evolution.git skills/self-evolution
+git clone https://github.com/d-wwei/openclaw-skill-self-evolution.git skills/self-evolution
 
 # 或复制到本地托管目录
-git clone https://github.com/YOUR_USERNAME/openclaw-skill-self-evolution.git /tmp/self-evolution-skill
+git clone https://github.com/d-wwei/openclaw-skill-self-evolution.git /tmp/self-evolution-skill
 mkdir -p ~/.openclaw/skills
 cp -r /tmp/self-evolution-skill ~/.openclaw/skills/self-evolution
 ```
